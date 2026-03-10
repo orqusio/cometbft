@@ -1,6 +1,6 @@
 module github.com/tendermint/tendermint
 
-go 1.22.0
+go 1.25.0
 
 require (
 	github.com/BurntSushi/toml v1.4.0
@@ -50,7 +50,7 @@ require (
 	github.com/go-git/go-git/v5 v5.13.0
 	github.com/golang/protobuf v1.5.4
 	github.com/ory/dockertest v3.3.5+incompatible
-	golang.org/x/sync v0.10.0
+	golang.org/x/sync v0.20.0
 	gonum.org/v1/gonum v0.15.0
 	google.golang.org/protobuf v1.35.2
 )
