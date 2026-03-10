@@ -5,7 +5,7 @@ go 1.22.0
 require (
 	github.com/BurntSushi/toml v1.4.0
 	github.com/ChainSafe/go-schnorrkel v1.1.0
-	github.com/Workiva/go-datastructures v1.1.5
+	github.com/Workiva/go-datastructures v1.1.7
 	github.com/adlio/schema v1.3.6
 	github.com/fortytw2/leaktest v1.3.0
 	github.com/go-kit/kit v0.13.0
