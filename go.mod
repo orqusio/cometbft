@@ -1,6 +1,7 @@
 module github.com/cometbft/cometbft
 
-go 1.23
+go 1.23.1
+
 toolchain go1.23.7
 
 require (
@@ -33,7 +34,7 @@ require (
 	github.com/snikch/goodman v0.0.0-20171125024755-10e37e294daa
 	github.com/spf13/cobra v1.9.1
 	github.com/spf13/viper v1.19.0
-	github.com/stretchr/testify v1.10.0
+	github.com/stretchr/testify v1.11.1
 	golang.org/x/crypto v0.36.0
 	golang.org/x/net v0.37.0
 	google.golang.org/grpc v1.71.0
