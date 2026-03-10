@@ -1,7 +1,6 @@
 module github.com/cometbft/cometbft
 
-go 1.23
-toolchain go1.23.7
+go 1.24.0
 
 require (
 	github.com/BurntSushi/toml v1.4.0
@@ -52,7 +51,7 @@ require (
 	github.com/supranational/blst v0.3.14
 	golang.org/x/exp v0.0.0-20250106191152-7588d65b2ba8
 	golang.org/x/sync v0.12.0
-	gonum.org/v1/gonum v0.15.1
+	gonum.org/v1/gonum v0.17.0
 	google.golang.org/protobuf v1.36.5
 )
 
